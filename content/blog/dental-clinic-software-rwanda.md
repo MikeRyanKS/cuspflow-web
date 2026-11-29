@@ -4,7 +4,6 @@ description: "Dental clinic software for Rwanda: what the certified EBM does, wh
 date: "2026-11-29"
 author: "The CuspFlow Team"
 readingTime: "3 min read"
-publishAt: "2026-11-29T12:50"
 cluster: "A. Country/buying guide"
 market: "Rwanda"
 primaryKeyword: "dental clinic software Rwanda"
