@@ -51,8 +51,8 @@ insurance carriers maintained by the clinic, and the country's data-protection l
 | A4 | Ghana | dental clinic management software Ghana | published | `dental-clinic-management-software-ghana` |
 | A5 | Tanzania | dental clinic software Tanzania | published | `dental-clinic-software-tanzania` |
 | A6 | Rwanda | dental clinic software Rwanda | published | `dental-clinic-software-rwanda` |
-| A7 | Zambia | dental practice software Zambia | planned | |
-| A8 | Bangladesh | dental clinic software Bangladesh | planned | |
+| A7 | Zambia | dental practice software Zambia | queued | `dental-practice-software-zambia` |
+| A8 | Bangladesh | dental clinic software Bangladesh | queued | `dental-clinic-software-bangladesh` |
 | A9 | Sri Lanka | dental clinic management software Sri Lanka | planned | |
 | A10 | Nepal | dental clinic software Nepal | planned | |
 | A11 | Philippines | dental clinic software Philippines | planned | |
@@ -90,8 +90,8 @@ We do not integrate with ZATCA and must not imply that we do.
 | B4 | Stock expiry before it costs you | dental inventory expiry tracking | Inventory | published | `dental-inventory-expiry-tracking` |
 | B5 | Paying associate dentist commission | dental associate commission calculation | Commissions | published | `dental-associate-commission-calculation` |
 | B6 | Keeping lab cases from going missing | dental lab case tracking | Lab Cases | published | `dental-lab-case-tracking` |
-| B7 | Payroll in a small clinic | dental clinic payroll | Payroll | planned | |
-| B8 | Setting a price list and holding it | dental treatment price list | Price Catalog | planned | |
+| B7 | Payroll in a small clinic | dental clinic payroll | Payroll | queued | `dental-clinic-payroll` |
+| B8 | Setting a price list and holding it | dental treatment price list | Price Catalog | queued | `dental-treatment-price-list` |
 | B9 | Chasing overdue patient balances | dental overdue patient balance | Overdue Payments | planned | |
 | B10 | Running private insurance claims | dental insurance claim tracking | Insurance Claims | planned | |
 | B11 | Medical history and allergy records worth having | dental patient medical history record | Patients | planned | |
@@ -116,7 +116,7 @@ live public pages, fetched at write time. No price comparisons, no disparagement
 | # | Topic | Primary keyword | Status | Slug |
 | --- | --- | --- | --- | --- |
 | C1 | Cloud or desktop dental software | cloud vs desktop dental software | published | `cloud-vs-desktop-dental-software` |
-| C2 | Choosing software when the internet is unreliable | dental software unreliable internet | planned | |
+| C2 | Choosing software when the internet is unreliable | dental software unreliable internet | queued | `dental-software-unreliable-internet` |
 | C3 | Alternatives to desktop-only dental software | desktop dental software alternatives | planned | |
 | C4 | Moving off spreadsheets and paper | dental clinic spreadsheet to software | planned | |
 | C5 | What to ask a dental software vendor before buying | questions to ask dental software vendor | planned | |

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A two column comparison of what still works at a dental reception desk when the internet drops and what stops completely">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="1" y="1" width="1198" height="628" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="64" y="92" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="42" font-weight="700" fill="#0f172a">Reception, ten minutes after the line drops</text>
+
+  <rect x="64" y="150" width="520" height="420" rx="18" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+  <text x="104" y="218" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="34" font-weight="600" fill="#059669">Carries on</text>
+  <text x="104" y="300" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#475569">
+    <tspan x="104" dy="0">The day list you printed</tspan>
+    <tspan x="104" dy="56">last night</tspan>
+  </text>
+  <text x="104" y="446" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#475569">
+    <tspan x="104" dy="0">Cash taken by hand, with</tspan>
+    <tspan x="104" dy="56">the amount written down</tspan>
+  </text>
+
+  <rect x="616" y="150" width="520" height="420" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="656" y="218" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="34" font-weight="600" fill="#0f172a">Stops dead</text>
+  <text x="656" y="300" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#475569">
+    <tspan x="656" dy="0">Booking a chair, moving</tspan>
+    <tspan x="656" dy="56">one, cancelling one</tspan>
+  </text>
+  <text x="656" y="446" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#475569">
+    <tspan x="656" dy="0">Looking up what this</tspan>
+    <tspan x="656" dy="56">patient still owes you</tspan>
+  </text>
+</svg>

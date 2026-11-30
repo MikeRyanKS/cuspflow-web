@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Two dental chambers feeding into a single patient record, with the household balance following the patient rather than the address">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="1" y="1" width="1198" height="628" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="64" y="92" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="42" font-weight="700" fill="#0f172a">Two chambers, one patient record</text>
+
+  <rect x="90" y="160" width="400" height="160" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="130" y="226" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="32" font-weight="600" fill="#0f172a">
+    <tspan x="130" dy="0">Chamber one</tspan>
+    <tspan x="130" dy="44" font-size="28" font-weight="400" fill="#475569">Morning list, own cash drawer</tspan>
+  </text>
+
+  <rect x="710" y="160" width="400" height="160" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="750" y="226" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="32" font-weight="600" fill="#0f172a">
+    <tspan x="750" dy="0">Chamber two</tspan>
+    <tspan x="750" dy="44" font-size="28" font-weight="400" fill="#475569">Evening list, own cash drawer</tspan>
+  </text>
+
+  <path d="M 290 320 L 290 380 L 600 380 L 600 424" stroke="#4361EE" stroke-width="4" fill="none"/>
+  <path d="M 910 320 L 910 380 L 600 380 L 600 424" stroke="#4361EE" stroke-width="4" fill="none"/>
+  <path d="M 600 424 l -11 -16 l 22 0 z" fill="#4361EE"/>
+
+  <rect x="300" y="440" width="600" height="150" rx="18" fill="#eef2ff" stroke="#4361EE" stroke-width="2"/>
+  <text x="344" y="506" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="32" font-weight="600" fill="#0f172a">
+    <tspan x="344" dy="0">One record, one balance in taka</tspan>
+    <tspan x="344" dy="44" font-size="28" font-weight="400" fill="#475569">Each payment stamped with the chamber that took it</tspan>
+  </text>
+</svg>
