@@ -1,10 +1,9 @@
 ---
 title: "Opening a Second Dental Clinic: A Checklist Nobody Sells You"
 description: "A checklist for opening a second dental clinic that covers the systems, not just the loan: what must be true at site one, and what breaks on day one of two."
-date: "2026-11-30"
+date: "2026-12-01"
 author: "The CuspFlow Team"
 readingTime: "3 min read"
-publishAt: "2026-11-30T16:40"
 cluster: "D. Role/checklist"
 market: "Global"
 primaryKeyword: "opening a second dental clinic checklist"
