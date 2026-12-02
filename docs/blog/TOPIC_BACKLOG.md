@@ -52,7 +52,7 @@ insurance carriers maintained by the clinic, and the country's data-protection l
 | A5 | Tanzania | dental clinic software Tanzania | published | `dental-clinic-software-tanzania` |
 | A6 | Rwanda | dental clinic software Rwanda | published | `dental-clinic-software-rwanda` |
 | A7 | Zambia | dental practice software Zambia | published | `dental-practice-software-zambia` |
-| A8 | Bangladesh | dental clinic software Bangladesh | queued | `dental-clinic-software-bangladesh` |
+| A8 | Bangladesh | dental clinic software Bangladesh | published | `dental-clinic-software-bangladesh` |
 | A9 | Sri Lanka | dental clinic management software Sri Lanka | planned | |
 | A10 | Nepal | dental clinic software Nepal | planned | |
 | A11 | Philippines | dental clinic software Philippines | planned | |

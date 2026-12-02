@@ -4,7 +4,6 @@ description: "Dental clinic software for Bangladesh: two chambers off one patien
 date: "2026-12-02"
 author: "The CuspFlow Team"
 readingTime: "3 min read"
-publishAt: "2026-12-02T08:10"
 cluster: "A. Country/buying guide"
 market: "Bangladesh"
 primaryKeyword: "dental clinic software Bangladesh"
