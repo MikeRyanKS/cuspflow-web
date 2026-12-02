@@ -1,10 +1,9 @@
 ---
 title: "Dental Practice Software in Zambia: What to Check First"
 description: "Dental practice software for Zambia: where Smart Invoice ends and your clinic system begins, kwacha on the printed slip, and who registers under the data law."
-date: "2026-12-01"
+date: "2026-12-02"
 author: "The CuspFlow Team"
 readingTime: "3 min read"
-publishAt: "2026-12-01T16:40"
 cluster: "A. Country/buying guide"
 market: "Zambia"
 primaryKeyword: "dental practice software Zambia"
