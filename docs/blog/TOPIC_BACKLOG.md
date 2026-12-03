@@ -90,7 +90,7 @@ We do not integrate with ZATCA and must not imply that we do.
 | B4 | Stock expiry before it costs you | dental inventory expiry tracking | Inventory | published | `dental-inventory-expiry-tracking` |
 | B5 | Paying associate dentist commission | dental associate commission calculation | Commissions | published | `dental-associate-commission-calculation` |
 | B6 | Keeping lab cases from going missing | dental lab case tracking | Lab Cases | published | `dental-lab-case-tracking` |
-| B7 | Payroll in a small clinic | dental clinic payroll | Payroll | queued | `dental-clinic-payroll` |
+| B7 | Payroll in a small clinic | dental clinic payroll | Payroll | published | `dental-clinic-payroll` |
 | B8 | Setting a price list and holding it | dental treatment price list | Price Catalog | queued | `dental-treatment-price-list` |
 | B9 | Chasing overdue patient balances | dental overdue patient balance | Overdue Payments | planned | |
 | B10 | Running private insurance claims | dental insurance claim tracking | Insurance Claims | planned | |

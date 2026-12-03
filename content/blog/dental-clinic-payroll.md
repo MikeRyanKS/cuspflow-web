@@ -4,7 +4,6 @@ description: "Dental clinic payroll without the month-end argument: what salary,
 date: "2026-12-03"
 author: "The CuspFlow Team"
 readingTime: "3 min read"
-publishAt: "2026-12-03T10:35"
 cluster: "B. Operational how-to"
 market: "Global"
 primaryKeyword: "dental clinic payroll"
