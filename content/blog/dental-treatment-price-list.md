@@ -1,10 +1,9 @@
 ---
 title: "Building a Dental Treatment Price List You Can Hold To"
 description: "How to build a dental treatment price list that survives real patients: what goes on it, who may change it, and why an open plan must keep its old price."
-date: "2026-12-05"
+date: "2026-12-06"
 author: "The CuspFlow Team"
 readingTime: "3 min read"
-publishAt: "2026-12-05T14:25"
 cluster: "B. Operational how-to"
 market: "Global"
 primaryKeyword: "dental treatment price list"
