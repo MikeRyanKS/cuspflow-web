@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A five step timeline for an unpaid dental balance, from the discharge gate finalising the bill through the overdue list, a statement, a call after thirty days, and an agreed instalment">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="1" y="1" width="1198" height="628" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="64" y="86" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="42" font-weight="700" fill="#0f172a">One route through an unpaid balance</text>
+
+  <path d="M 140 182 L 140 548" stroke="#e2e8f0" stroke-width="6" fill="none"/>
+
+  <circle cx="140" cy="182" r="18" fill="#4361EE"/>
+  <text x="196" y="194" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="32" fill="#0f172a">The discharge gate finalises the bill first</text>
+
+  <circle cx="140" cy="274" r="18" fill="#ffffff" stroke="#4361EE" stroke-width="5"/>
+  <text x="196" y="286" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="32" fill="#0f172a">Whatever is left shows on the overdue list</text>
+
+  <circle cx="140" cy="366" r="18" fill="#ffffff" stroke="#4361EE" stroke-width="5"/>
+  <text x="196" y="378" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="32" fill="#0f172a">A statement goes out carrying a due date</text>
+
+  <circle cx="140" cy="458" r="18" fill="#ffffff" stroke="#4361EE" stroke-width="5"/>
+  <text x="196" y="470" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="32" fill="#0f172a">Past thirty days, one named person calls</text>
+
+  <circle cx="140" cy="548" r="18" fill="#059669"/>
+  <text x="196" y="560" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="32" fill="#0f172a">An instalment is agreed and written down</text>
+</svg>

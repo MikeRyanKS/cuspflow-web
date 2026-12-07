@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A decision tree showing a billed treatment leading to one of two receipt layouts, a thirteen percent VAT line or no tax line at all, with the rate held as a clinic setting">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="1" y="1" width="1198" height="628" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="64" y="86" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="42" font-weight="700" fill="#0f172a">Does a tax line belong on your receipt?</text>
+
+  <rect x="64" y="266" width="300" height="118" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="96" y="312" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#0f172a">
+    <tspan x="96" dy="0">A treatment</tspan>
+    <tspan x="96" dy="40">is billed</tspan>
+  </text>
+
+  <path d="M 364 325 L 404 325" stroke="#475569" stroke-width="4" fill="none"/>
+  <path d="M 404 325 l -16 -11 l 0 22 z" fill="#475569"/>
+
+  <rect x="420" y="250" width="300" height="150" rx="16" fill="#eef2ff" stroke="#4361EE" stroke-width="2"/>
+  <text x="452" y="312" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" font-weight="600" fill="#0f172a">
+    <tspan x="452" dy="0">Is that service</tspan>
+    <tspan x="452" dy="40">taxable for you?</tspan>
+  </text>
+
+  <path d="M 720 325 L 755 325 L 755 200 L 786 200" stroke="#475569" stroke-width="4" fill="none"/>
+  <path d="M 786 200 l -16 -11 l 0 22 z" fill="#475569"/>
+  <path d="M 720 325 L 755 325 L 755 460 L 786 460" stroke="#475569" stroke-width="4" fill="none"/>
+  <path d="M 786 460 l -16 -11 l 0 22 z" fill="#475569"/>
+
+  <rect x="802" y="140" width="334" height="120" rx="16" fill="#ffffff" stroke="#4361EE" stroke-width="2"/>
+  <text x="834" y="212" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#0f172a">VAT 13% as its own line</text>
+
+  <rect x="802" y="400" width="334" height="120" rx="16" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+  <text x="834" y="472" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#0f172a">No tax line at all</text>
+
+  <text x="64" y="584" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" fill="#475569">Either answer is a clinic setting, entered once, never retyped per invoice</text>
+</svg>

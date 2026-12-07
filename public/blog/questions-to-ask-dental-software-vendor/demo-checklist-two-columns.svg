@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A checklist of eight things to make a dental software vendor demonstrate live, including your own price list, a second branch, your receipt paper, a data export and support hours">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="1" y="1" width="1198" height="628" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="64" y="86" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="42" font-weight="700" fill="#0f172a">Make them show it, not say it</text>
+
+  <path d="M 604 150 L 604 530" stroke="#e2e8f0" stroke-width="2"/>
+
+  <path d="M 72 184 l 12 14 l 22 -28" stroke="#059669" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="200" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#0f172a">Your own price list, loaded in</text>
+
+  <path d="M 72 274 l 12 14 l 22 -28" stroke="#059669" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="290" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#0f172a">A patient billed at branch two</text>
+
+  <path d="M 72 364 l 12 14 l 22 -28" stroke="#059669" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="380" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#0f172a">Your receipt on your paper</text>
+
+  <path d="M 72 454 l 12 14 l 22 -28" stroke="#059669" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="470" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#0f172a">A full export of your data</text>
+
+  <path d="M 648 184 l 12 14 l 22 -28" stroke="#4361EE" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="716" y="200" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#0f172a">What the front desk cannot see</text>
+
+  <path d="M 648 274 l 12 14 l 22 -28" stroke="#4361EE" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="716" y="290" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#0f172a">The system on a weak line</text>
+
+  <path d="M 648 364 l 12 14 l 22 -28" stroke="#4361EE" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="716" y="380" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#0f172a">Your currency on a long total</text>
+
+  <path d="M 648 454 l 12 14 l 22 -28" stroke="#4361EE" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="716" y="470" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" fill="#0f172a">Who answers on a Saturday</text>
+</svg>

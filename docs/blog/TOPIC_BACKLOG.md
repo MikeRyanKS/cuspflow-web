@@ -53,8 +53,8 @@ insurance carriers maintained by the clinic, and the country's data-protection l
 | A6 | Rwanda | dental clinic software Rwanda | published | `dental-clinic-software-rwanda` |
 | A7 | Zambia | dental practice software Zambia | published | `dental-practice-software-zambia` |
 | A8 | Bangladesh | dental clinic software Bangladesh | published | `dental-clinic-software-bangladesh` |
-| A9 | Sri Lanka | dental clinic management software Sri Lanka | planned | |
-| A10 | Nepal | dental clinic software Nepal | planned | |
+| A9 | Sri Lanka | dental clinic management software Sri Lanka | queued | `dental-clinic-management-software-sri-lanka` |
+| A10 | Nepal | dental clinic software Nepal | queued | `dental-clinic-software-nepal` |
 | A11 | Philippines | dental clinic software Philippines | planned | |
 | A12 | Fiji and the Pacific islands | dental clinic software Fiji | planned | |
 
@@ -92,8 +92,8 @@ We do not integrate with ZATCA and must not imply that we do.
 | B6 | Keeping lab cases from going missing | dental lab case tracking | Lab Cases | published | `dental-lab-case-tracking` |
 | B7 | Payroll in a small clinic | dental clinic payroll | Payroll | published | `dental-clinic-payroll` |
 | B8 | Setting a price list and holding it | dental treatment price list | Price Catalog | published | `dental-treatment-price-list` |
-| B9 | Chasing overdue patient balances | dental overdue patient balance | Overdue Payments | planned | |
-| B10 | Running private insurance claims | dental insurance claim tracking | Insurance Claims | planned | |
+| B9 | Chasing overdue patient balances | dental overdue patient balance | Overdue Payments | queued | `dental-overdue-patient-balance` |
+| B10 | Running private insurance claims | dental insurance claim tracking | Insurance Claims | queued | `dental-insurance-claim-tracking` |
 | B11 | Medical history and allergy records worth having | dental patient medical history record | Patients | planned | |
 | B12 | Scheduling several dentists across chairs | dental appointment scheduling multiple dentists | Appointments | planned | |
 | B13 | Receipts that survive an audit | dental clinic receipt numbering | Billing, Print | planned | |
@@ -119,7 +119,7 @@ live public pages, fetched at write time. No price comparisons, no disparagement
 | C2 | Choosing software when the internet is unreliable | dental software unreliable internet | queued | `dental-software-unreliable-internet` |
 | C3 | Alternatives to desktop-only dental software | desktop dental software alternatives | planned | |
 | C4 | Moving off spreadsheets and paper | dental clinic spreadsheet to software | planned | |
-| C5 | What to ask a dental software vendor before buying | questions to ask dental software vendor | planned | |
+| C5 | What to ask a dental software vendor before buying | questions to ask dental software vendor | queued | `questions-to-ask-dental-software-vendor` |
 | C6 | Getting your own data back out | dental software data export | planned | |
 | C7 | Software for a clinic opening its second branch | dental software second branch | planned | |
 | C8 | Free dental clinic software, and what you give up | free dental clinic software | planned | |
@@ -133,7 +133,7 @@ live public pages, fetched at write time. No price comparisons, no disparagement
 | --- | --- | --- | --- | --- |
 | D1 | The receptionist's opening and closing checklist | dental receptionist daily checklist | published | `dental-receptionist-daily-checklist` |
 | D2 | Opening a second clinic | opening a second dental clinic checklist | published | `opening-a-second-dental-clinic-checklist` |
-| D3 | What a practice owner should check every Monday | dental practice owner weekly review | planned | |
+| D3 | What a practice owner should check every Monday | dental practice owner weekly review | skipped | Skipped 2026-12-07: ADA, AAPD and DentistryIQ already own the dental KPI query |
 | D4 | Month-end in a dental clinic | dental clinic month end checklist | planned | |
 | D5 | Onboarding a new staff member | dental clinic new staff onboarding | planned | |
 | D6 | Closing out the year | dental clinic year end checklist | planned | |

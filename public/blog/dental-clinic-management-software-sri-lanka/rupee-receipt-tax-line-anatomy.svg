@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="An annotated dental receipt in Sri Lankan rupees, showing the branch in the header, treatment lines, a tax line of its own, one total, and a receipt number with no gaps">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="1" y="1" width="1198" height="628" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="64" y="86" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="42" font-weight="700" fill="#0f172a">What has to be right on the printed receipt</text>
+
+  <rect x="64" y="134" width="520" height="436" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+
+  <text x="96" y="192" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" font-weight="600" fill="#0f172a">Your clinic, Colombo branch</text>
+  <path d="M 96 214 L 552 214" stroke="#e2e8f0" stroke-width="2"/>
+
+  <text x="96" y="266" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" fill="#475569">Scaling</text>
+  <text x="552" y="266" text-anchor="end" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" fill="#0f172a">Rs. 6,500</text>
+  <text x="96" y="312" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" fill="#475569">Composite filling</text>
+  <text x="552" y="312" text-anchor="end" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" fill="#0f172a">Rs. 9,000</text>
+
+  <rect x="88" y="340" width="472" height="54" rx="10" fill="#eef2ff"/>
+  <text x="104" y="376" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" fill="#3451D1">VAT 18%</text>
+  <text x="544" y="376" text-anchor="end" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" fill="#3451D1">Rs. 2,790</text>
+
+  <path d="M 96 424 L 552 424" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="96" y="470" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#0f172a">Total</text>
+  <text x="552" y="470" text-anchor="end" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#0f172a">Rs. 18,290</text>
+
+  <text x="96" y="532" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" fill="#475569">Receipt 00412</text>
+
+  <path d="M 592 184 L 648 184" stroke="#475569" stroke-width="3" fill="none"/>
+  <path d="M 648 184 l -14 -9 l 0 18 z" fill="#475569"/>
+  <text x="672" y="193" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" fill="#0f172a">Branch, not just the clinic</text>
+
+  <path d="M 592 289 L 648 289" stroke="#475569" stroke-width="3" fill="none"/>
+  <path d="M 648 289 l -14 -9 l 0 18 z" fill="#475569"/>
+  <text x="672" y="298" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" fill="#0f172a">Rupee amounts that separate</text>
+
+  <path d="M 592 367 L 648 367" stroke="#4361EE" stroke-width="3" fill="none"/>
+  <path d="M 648 367 l -14 -9 l 0 18 z" fill="#4361EE"/>
+  <text x="672" y="376" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" fill="#0f172a">Tax on its own line, or none</text>
+
+  <path d="M 592 462 L 648 462" stroke="#475569" stroke-width="3" fill="none"/>
+  <path d="M 648 462 l -14 -9 l 0 18 z" fill="#475569"/>
+  <text x="672" y="471" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" fill="#0f172a">One total, nothing to recompute</text>
+
+  <path d="M 592 524 L 648 524" stroke="#059669" stroke-width="3" fill="none"/>
+  <path d="M 648 524 l -14 -9 l 0 18 z" fill="#059669"/>
+  <text x="672" y="533" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" fill="#0f172a">Numbering with no gaps</text>
+</svg>
