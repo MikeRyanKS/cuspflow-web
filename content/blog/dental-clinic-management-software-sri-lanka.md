@@ -4,7 +4,6 @@ description: "Dental clinic management software in Sri Lanka: rupee totals that 
 date: "2026-12-08"
 author: "The CuspFlow Team"
 readingTime: "3 min read"
-publishAt: "2026-12-08T10:35"
 cluster: "A. Country/buying guide"
 market: "Sri Lanka"
 primaryKeyword: "dental clinic management software Sri Lanka"
