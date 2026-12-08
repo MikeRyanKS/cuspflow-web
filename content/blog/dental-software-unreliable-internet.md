@@ -1,10 +1,9 @@
 ---
 title: "Choosing Dental Software When the Internet Is Not Reliable"
 description: "Dental software for unreliable internet: what a cloud system loses when the line drops, what a local install costs you instead, and cheap fixes at reception."
-date: "2026-12-07"
+date: "2026-12-08"
 author: "The CuspFlow Team"
 readingTime: "3 min read"
-publishAt: "2026-12-07T12:50"
 cluster: "C. Switching/alternatives"
 market: "Global"
 primaryKeyword: "dental software unreliable internet"
