@@ -1,10 +1,9 @@
 ---
 title: "Dental Clinic Software in Nepal: What to Look For"
 description: "Dental clinic software in Nepal: rupee totals that hold, a receipt that carries a tax line or cleanly does not, and one record across Kathmandu and Pokhara."
-date: "2026-12-10"
+date: "2026-12-11"
 author: "The CuspFlow Team"
 readingTime: "3 min read"
-publishAt: "2026-12-10T14:25"
 cluster: "A. Country/buying guide"
 market: "Nepal"
 primaryKeyword: "dental clinic software Nepal"
