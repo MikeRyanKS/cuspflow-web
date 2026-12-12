@@ -1,10 +1,9 @@
 ---
 title: "How to Chase an Overdue Patient Balance in a Dental Clinic"
 description: "An overdue patient balance is worked on a schedule, not on memory: finalise at the chair, one list, a dated statement, and one named person who calls."
-date: "2026-12-11"
+date: "2026-12-12"
 author: "The CuspFlow Team"
 readingTime: "3 min read"
-publishAt: "2026-12-11T16:40"
 cluster: "B. Operational how-to"
 market: "Global"
 primaryKeyword: "dental overdue patient balance"
