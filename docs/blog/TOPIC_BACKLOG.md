@@ -93,7 +93,7 @@ We do not integrate with ZATCA and must not imply that we do.
 | B7 | Payroll in a small clinic | dental clinic payroll | Payroll | published | `dental-clinic-payroll` |
 | B8 | Setting a price list and holding it | dental treatment price list | Price Catalog | published | `dental-treatment-price-list` |
 | B9 | Chasing overdue patient balances | dental overdue patient balance | Overdue Payments | published | `dental-overdue-patient-balance` |
-| B10 | Running private insurance claims | dental insurance claim tracking | Insurance Claims | queued | `dental-insurance-claim-tracking` |
+| B10 | Running private insurance claims | dental insurance claim tracking | Insurance Claims | published | `dental-insurance-claim-tracking` |
 | B11 | Medical history and allergy records worth having | dental patient medical history record | Patients | planned | |
 | B12 | Scheduling several dentists across chairs | dental appointment scheduling multiple dentists | Appointments | planned | |
 | B13 | Receipts that survive an audit | dental clinic receipt numbering | Billing, Print | planned | |

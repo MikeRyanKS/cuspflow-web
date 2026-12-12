@@ -4,7 +4,6 @@ description: "Dental insurance claim tracking when there is no national payer: y
 date: "2026-12-12"
 author: "The CuspFlow Team"
 readingTime: "3 min read"
-publishAt: "2026-12-12T08:10"
 cluster: "B. Operational how-to"
 market: "Global"
 primaryKeyword: "dental insurance claim tracking"
