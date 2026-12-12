@@ -37,3 +37,14 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      # Verifies what actually went out: cuspflow.co is 200 and indexable, www
+      # 301s to it, and the workers.dev host serves nothing. Runs after the
+      # deploys because it checks the live site, not the build — a correct
+      # wrangler.toml that never shipped looks exactly like a fixed site.
+      #
+      # This exists because the analogous duplicate on splitre.app went
+      # unnoticed for months while every canonical tag and sitemap entry was
+      # already correct. Nothing earlier in this pipeline would catch it.
+      - name: Verify cuspflow.co is the only hostname serving the site
+        run: npm run check:host

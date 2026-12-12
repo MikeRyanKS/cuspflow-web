@@ -18,6 +18,13 @@ name = "cuspflow-www-redirect"
 main = "worker/www-redirect.ts"
 compatibility_date = "2024-09-23"
 
+# Same reasoning as wrangler.toml: this Worker is reachable at www.cuspflow.co
+# and has no business answering on a workers.dev host as well. It only ever
+# returns a 301, so an indexed copy would be harmless rather than a duplicate
+# site, but leaving a default on because its blast radius is small is how the
+# main Worker ended up serving the whole site on an address nobody chose.
+workers_dev = false
+
 routes = [
   { pattern = "www.cuspflow.co", custom_domain = true },
 ]

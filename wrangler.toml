@@ -2,6 +2,22 @@ name = "cuspflow-web"
 main = "worker/index.ts"
 compatibility_date = "2024-09-23"
 
+# The marketing site is reachable at cuspflow.co and nowhere else.
+#
+# Cloudflare mints `<script>.<subdomain>.workers.dev` for every Worker and
+# leaves it on by default, so this site was also being served, in full and with
+# `robots.txt: Allow: /`, at cuspflow-web.mike-f52.workers.dev. Every page
+# carried a canonical tag naming cuspflow.co, and that is not enough: Google
+# indexed the .pages.dev copy of splitre.app for months with a correct canonical
+# and a correct sitemap, and ranked it above the real domain on a search for the
+# brand. A canonical is a hint, not an instruction.
+#
+# There is no use for the workers.dev host here: the Worker has a custom domain,
+# and `wrangler dev` does not need it. Turning it off removes the duplicate at
+# the request rather than asking a crawler not to believe its own eyes.
+# `npm run check:host` fails the deploy if it ever answers again.
+workers_dev = false
+
 # Static export from `next build`. Assets that exist are served by the platform
 # without invoking the Worker; anything else falls through to worker/index.ts,
 # which serves /api/try and hands everything else back to ASSETS.
